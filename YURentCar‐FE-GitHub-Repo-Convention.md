@@ -67,7 +67,6 @@
 - PRMerge : Pull Request 시 사용
 - Feat : (추가) 기능 구현 (만드는 중에 예전 코드를 건드려도)
 - Fix : 추가되는건 없으면서 원래 것만 수정되는 상황 모두
-- Setting : 개발 환경 세팅 (파일 구조나 npm, gitignore, react 같은 개발 환경 세팅시)
 - Chore : 사소한 일 (배포, 개발 환경 세팅 등의 위의 사항들이 아닌 모든 커밋)
 <br>
 
