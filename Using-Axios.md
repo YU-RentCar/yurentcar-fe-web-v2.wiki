@@ -64,9 +64,8 @@ api.interceptors.response.use(
 
 ### Axios API 작성법
 - axios 인스턴스도 생성하고 요청과 응답에 대한 interceptor 까지 정의하였으니 실제 요청을 보내고 응답을 받을 메소드를 생성
-- src/api/ 에 각 페이지 별로 필요한 메소드들을 모아둔 파일로 생성됨 (ex. MyPageAxios.js ... )
+- src/api/ 에 각 페이지 별로 필요한 메소드들을 모아둔 파일로 생성됨
 ```javascript
-// src/api/MyPageAxios.js
 let getUserInfo = () => {
   return api({
   /* config */
@@ -89,7 +88,6 @@ let getUserInfo = () => {
 ### 실제 적용
 - 요청을 보낼 메소드까지 제작했으니 실제 적용하여 응답을 처리해야함
 ```javascript
-// MyPageUserInfo.js
 async () => {
       await getUserInfo()
         .then((response) => {
